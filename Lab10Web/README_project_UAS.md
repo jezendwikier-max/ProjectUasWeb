@@ -6,8 +6,6 @@
 | **NIM** | 312510106 |
 | **Kelas** | I252A |
 
-**Video dokumentasi (YouTube):** _isi link_
-**Demo aplikasi:** _isi link, atau hapus baris ini_
 
 ## Deskripsi
 
@@ -112,81 +110,107 @@ Prepared statement, token CSRF pada form, escaping output, dan regenerasi sessio
 
 ### 1. Autentikasi
 **Registrasi**
-![Registrasi](screenshots/01-registrasi.png)
+<img width="1920" height="1080" alt="Screenshot (429)" src="https://github.com/user-attachments/assets/3cba0f6b-f919-4040-8d94-b31c396e519f" />
+
 
 **Login**
-![Login](screenshots/02-login.png)
+<img width="1920" height="1080" alt="Screenshot (400)" src="https://github.com/user-attachments/assets/e4241386-4e1f-4715-8d6b-cd05e1683b5d" />
+
 
 **Login gagal**
-![Login gagal](screenshots/03-login-gagal.png)
+<img width="1920" height="1080" alt="Screenshot (401)" src="https://github.com/user-attachments/assets/755b22d9-43ed-431d-9a17-613eafa01903" />
+
 
 **Dashboard**
-![Dashboard](screenshots/04-dashboard.png)
+<img width="1920" height="1080" alt="Screenshot (402)" src="https://github.com/user-attachments/assets/8aa4c169-e979-428d-89ca-65a3ce33e810" />
+
 
 **Profil**
-![Profil](screenshots/05-profil.png)
+<img width="1920" height="1080" alt="Screenshot (403)" src="https://github.com/user-attachments/assets/f6d4bae9-65ea-4d8b-bf02-e083d8555d0f" />
+
 
 **Logout**
-![Logout](screenshots/06-logout.png)
+<img width="1920" height="1080" alt="Screenshot (404)" src="https://github.com/user-attachments/assets/9bf11f24-8353-4edf-afb4-52d4b2f8d89b" />
+
 
 ### 2. Artikel
 **Daftar artikel**
-![Daftar artikel](screenshots/07-artikel.png)
+<img width="1920" height="1080" alt="Screenshot (405)" src="https://github.com/user-attachments/assets/7f275cb1-b60f-4a5d-acea-5ed14ea1aa1a" />
+
 
 **Tambah artikel**
-![Tambah artikel](screenshots/08-artikel-tambah.png)
+<img width="1920" height="1080" alt="Screenshot (408)" src="https://github.com/user-attachments/assets/a35a76ed-e103-420e-be55-e3aa2ee686e9" />
+
 
 **Ubah artikel**
-![Ubah artikel](screenshots/09-artikel-ubah.png)
+<img width="1920" height="1080" alt="Screenshot (410)" src="https://github.com/user-attachments/assets/76f84fb5-8bf8-44ab-9e65-fb64198588e2" />
+
 
 **Hapus artikel**
-![Hapus artikel](screenshots/10-artikel-hapus.png)
+<img width="1920" height="1080" alt="Screenshot (412)" src="https://github.com/user-attachments/assets/e9e3f7de-745a-4c57-8d12-fbd6f9b5686b" />
+
 
 **Pencarian dan filter**
-![Pencarian dan filter](screenshots/11-pencarian-filter.png)
+<img width="1920" height="1080" alt="Screenshot (413)" src="https://github.com/user-attachments/assets/c9e4591f-50c8-480c-9605-356be428e650" />
+
 
 **Pagination**
-![Pagination](screenshots/12-pagination.png)
+<img width="1920" height="1080" alt="Screenshot (414)" src="https://github.com/user-attachments/assets/999f4bd5-327a-43bb-bbc6-130c9a718bda" />
+
 
 ### 3. Kategori
 **Daftar kategori**
-![Daftar kategori](screenshots/13-kategori.png)
+<img width="1920" height="1080" alt="Screenshot (415)" src="https://github.com/user-attachments/assets/ba1e6ee6-2e7f-4bec-963f-5d09d5ea62f0" />
+
 
 **Tambah kategori**
-![Tambah kategori](screenshots/14-kategori-tambah.png)
+<img width="1920" height="1080" alt="Screenshot (416)" src="https://github.com/user-attachments/assets/6a877042-8a80-430b-bb48-afd459a27362" />
+
 
 **Ubah kategori**
-![Ubah kategori](screenshots/15-kategori-ubah.png)
+<img width="1920" height="1080" alt="Screenshot (417)" src="https://github.com/user-attachments/assets/cb70f6e0-5693-4550-aaad-83be71c3c1c9" />
+
 
 **Hapus kategori**
-![Hapus kategori](screenshots/16-kategori-hapus.png)
+<img width="1920" height="1080" alt="Screenshot (418)" src="https://github.com/user-attachments/assets/4a1ed290-a34e-49e1-9e38-ac065e8f7f67" />
+
 
 ### 4. Pengguna (Admin)
 **Data pengguna**
-![Data pengguna](screenshots/17-user.png)
+<img width="1920" height="1080" alt="Screenshot (419)" src="https://github.com/user-attachments/assets/d17aeee1-51b8-4e21-bdea-70fdccf4d66b" />
+
 
 **Tambah pengguna**
-![Tambah pengguna](screenshots/18-user-tambah.png)
+<img width="1920" height="1080" alt="Screenshot (420)" src="https://github.com/user-attachments/assets/17d17ea5-6685-4dc4-87b5-5d79a984d183" />
+
 
 **Ubah pengguna**
-![Ubah pengguna](screenshots/19-user-ubah.png)
+<img width="1920" height="1080" alt="Screenshot (421)" src="https://github.com/user-attachments/assets/7eb1b1c2-5525-432d-99a7-70c082857f43" />
+
 
 **Hapus pengguna**
-![Hapus pengguna](screenshots/20-user-hapus.png)
+<img width="1920" height="1080" alt="Screenshot (422)" src="https://github.com/user-attachments/assets/7191ddca-b39b-4646-816b-d011c67ea4a9" />
+
 
 **Halaman Kelola (Admin)**
-![Kelola admin](screenshots/21-admin-kelola.png)
+<img width="1920" height="1080" alt="Screenshot (423)" src="https://github.com/user-attachments/assets/5323cb30-b3f9-4863-9016-03dcf0551faf" />
+
 
 ### 5. Hak Akses dan Error
 **Tampilan role user**
-![Role user](screenshots/22-role-user.png)
+<img width="1920" height="1080" alt="Screenshot (424)" src="https://github.com/user-attachments/assets/e1b62754-4486-4826-8567-11f9b2fa8770" />
+
 
 **403 Akses ditolak**
-![403](screenshots/23-403.png)
+<img width="1920" height="1080" alt="Screenshot (425)" src="https://github.com/user-attachments/assets/1e1079a4-f1f3-4641-9674-d00bb3793be7" />
+
 
 **404 Halaman tidak ditemukan**
-![404](screenshots/24-404.png)
+<img width="1920" height="1080" alt="Screenshot (426)" src="https://github.com/user-attachments/assets/c3ccfe83-09f2-4ccc-b620-b7b656840cfb" />
+
 
 ### 6. Tampilan Mobile
-![Mobile](screenshots/25-mobile.png)
-![Menu mobile](screenshots/26-mobile-menu.png)
+<img width="1920" height="1080" alt="Screenshot (427)" src="https://github.com/user-attachments/assets/044fdc71-7daa-4474-bd26-f40010d54b08" />
+
+<img width="1920" height="1080" alt="Screenshot (428)" src="https://github.com/user-attachments/assets/4b5d385a-75b7-44cc-9baf-49ac98bbed70" />
+
